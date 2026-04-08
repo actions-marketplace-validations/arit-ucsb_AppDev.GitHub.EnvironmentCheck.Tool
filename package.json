@@ -1,6 +1,6 @@
 {
   "name": "@arit-ucsb/github-environmentcheck-tool",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "This is a GitHub action workflow step that will fail if any of the specified GitHub Environments do not exist in the repository.",
   "main": "index.js",
   "scripts": {
@@ -23,8 +23,8 @@
   },
   "homepage": "https://github.com/arit-ucsb/AppDev.GitHub.EnvironmentCheck.Tool#readme",
   "devDependencies": {
-    "@actions/core": "^1.11.1",
-    "@actions/github": "^6.0.1",
+    "@actions/core": "^3.0.0",
+    "@actions/github": "^9.0.0",
     "@vercel/ncc": "^0.38.4"
   }
 }
