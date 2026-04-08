@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest # (or the runner of your choice)
     steps:
       - name: Check Environments
-        uses: arit-ucsb/AppDev.GitHub.EnvironmentCheck.Tool@v1 # (or the latest version)
+        uses: arit-ucsb/AppDev.GitHub.EnvironmentCheck.Tool@v2 # (or the latest version)
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           # List the required environments here, one per line

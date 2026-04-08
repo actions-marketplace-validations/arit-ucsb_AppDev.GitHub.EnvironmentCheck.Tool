@@ -1,6 +1,6 @@
 {
   "name": "@arit-ucsb/github-environmentcheck-tool",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "This is a GitHub action workflow step that will fail if any of the specified GitHub Environments do not exist in the repository.",
   "main": "index.js",
   "scripts": {
